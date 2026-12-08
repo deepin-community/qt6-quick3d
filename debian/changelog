@@ -1,3 +1,9 @@
+qt6-quick3d (6.12.0+dfsg-0deepin1) unstable; urgency=medium
+
+  * Mark the riscv64 std::_Sp_counted_ptr typeinfos optional
+
+ -- lichenggang <lichenggang@uniontech.com>  Wed, 09 Dec 2026 04:56:30 +0800
+
 qt6-quick3d (6.12.0+dfsg-0deepin0) unstable; urgency=medium
 
   * Cleanroom rebuild against Qt 6.12.0 upstream tarball
